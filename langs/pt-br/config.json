@@ -1,0 +1,33 @@
+{
+  "lang": "pt-br",
+  "mod_id": "tl.pt-br",
+  "name": "Tradução Português (Brasil)",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.0",
+  "author": "Дмитрий Волков",
+  "description": "Tradução completa em Português do Brasil para Anna Netorase (Windows e Android).",
+  "priority": 500,
+  "out_content": "tl/pt-br_content_full.json",
+  "registry_ids": "master_en/registry_ids.json",
+  "chunks": [
+    "langs/pt-br/chunks/part_00.json",
+    "langs/pt-br/chunks/part_01.json",
+    "langs/pt-br/chunks/part_02.json",
+    "langs/pt-br/chunks/part_03.json",
+    "langs/pt-br/chunks/part_04.json",
+    "langs/pt-br/chunks/part_05.json",
+    "langs/pt-br/chunks/part_06.json",
+    "langs/pt-br/chunks/part_07.json",
+    "langs/pt-br/chunks/part_08.json",
+    "langs/pt-br/chunks/part_09.json",
+    "langs/pt-br/chunks/part_10.json",
+    "langs/pt-br/chunks/part_11.json"
+  ],
+  "masters": [
+    "master_en/master_content.json"
+  ],
+  "ui_files": [
+    "langs/pt-br/ui.json"
+  ]
+}

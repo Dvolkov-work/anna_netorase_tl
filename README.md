@@ -10,19 +10,21 @@ Cross-platform `.anmod` localization packs (Windows & Android) for **Anna Netora
 
 | Language | Code | Status | Version | Direct Install URL (Android / Add URL) |
 | :--- | :---: | :---: | :---: | :--- |
-| **Brazilian Portuguese** | `pt-BR` | **Coming Soon** | — | *In development* |
+| **Brazilian Portuguese** (`Português BR`) | `pt-br` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-pt-br.anmod` |
+| **German** (`Deutsch`) | `de` | **Coming Soon** | — | *In development* |
 | **Indonesian** | `id` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-id.anmod` |
 | **Japanese** (`日本語`) | `ja` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-ja.anmod` |
 | **Russian** (`Русский`) | `ru` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-ru.anmod` |
 | **Spanish** (`Español`) | `es` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-es.anmod` |
 | **Thai** (`ภาษาไทย`) | `th` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-th.anmod` |
+| **Turkish** (`Türkçe`) | `tr` | **Coming Soon** | — | *In development* |
 | **Vietnamese** (`Tiếng Việt`) | `vi` | Ready | `1.1.0` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/tl-vi.anmod` |
 
 ### Optional Companion Mod
 
 | Mod | Version | Languages | Direct Install URL |
 | :--- | :---: | :--- | :--- |
-| **Cheat Console UI** (`volkov.cheat-console`) | `0.3.1` | `EN` / `ES` / `ID` / `JA` / `RU` / `TH` / `VI` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/cheat-console.anmod` |
+| **Cheat Console UI** (`volkov.cheat-console`) | `0.3.2` | `EN` / `ES` / `ID` / `JA` / `PT-BR` / `RU` / `TH` / `VI` | `https://raw.githubusercontent.com/Dvolkov-work/anna_netorase_tl/main/dist/cheat-console.anmod` |
 
 ---
 
