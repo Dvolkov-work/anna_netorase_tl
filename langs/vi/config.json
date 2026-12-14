@@ -1,0 +1,33 @@
+{
+  "lang": "vi",
+  "mod_id": "tl.vi",
+  "name": "Bản dịch Tiếng Việt",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.0",
+  "author": "Дмитрий Волков",
+  "description": "Bản dịch Tiếng Việt đầy đủ cho Anna Netorase (Windows & Android).",
+  "priority": 500,
+  "out_content": "tl/vi_content_full.json",
+  "registry_ids": "master_en/registry_ids.json",
+  "chunks": [
+    "langs/vi/chunks/part_00.json",
+    "langs/vi/chunks/part_01.json",
+    "langs/vi/chunks/part_02.json",
+    "langs/vi/chunks/part_03.json",
+    "langs/vi/chunks/part_04.json",
+    "langs/vi/chunks/part_05.json",
+    "langs/vi/chunks/part_06.json",
+    "langs/vi/chunks/part_07.json",
+    "langs/vi/chunks/part_08.json",
+    "langs/vi/chunks/part_09.json",
+    "langs/vi/chunks/part_10.json",
+    "langs/vi/chunks/part_11.json"
+  ],
+  "masters": [
+    "master_en/master_content.json"
+  ],
+  "ui_files": [
+    "langs/vi/ui.json"
+  ]
+}

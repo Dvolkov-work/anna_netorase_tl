@@ -1,0 +1,11 @@
+{
+  "author": "Дмитрий Волков",
+  "description": "Traducción completa al español para Anna Netorase (Windows y Android).",
+  "entry": "mod.js",
+  "gameVersion": ">=1.4.0",
+  "id": "tl.es",
+  "model": 1,
+  "name": "Traducción al Español",
+  "priority": 500,
+  "version": "1.1.0"
+}

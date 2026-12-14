@@ -1,0 +1,11 @@
+{
+  "author": "Дмитрий Волков",
+  "description": "Bản dịch Tiếng Việt đầy đủ cho Anna Netorase (Windows & Android).",
+  "entry": "mod.js",
+  "gameVersion": ">=1.4.0",
+  "id": "tl.vi",
+  "model": 1,
+  "name": "Bản dịch Tiếng Việt",
+  "priority": 500,
+  "version": "1.1.0"
+}

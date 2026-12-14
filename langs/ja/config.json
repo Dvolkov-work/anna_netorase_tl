@@ -1,0 +1,33 @@
+{
+  "lang": "ja",
+  "mod_id": "tl.ja",
+  "name": "日本語完全翻訳",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.0",
+  "author": "Дмитрий Волков",
+  "description": "Anna Netorase 完全日本語翻訳（Windows & Android対応）。",
+  "priority": 500,
+  "out_content": "tl/ja_content_full.json",
+  "registry_ids": "master_en/registry_ids.json",
+  "chunks": [
+    "langs/ja/chunks/part_00.json",
+    "langs/ja/chunks/part_01.json",
+    "langs/ja/chunks/part_02.json",
+    "langs/ja/chunks/part_03.json",
+    "langs/ja/chunks/part_04.json",
+    "langs/ja/chunks/part_05.json",
+    "langs/ja/chunks/part_06.json",
+    "langs/ja/chunks/part_07.json",
+    "langs/ja/chunks/part_08.json",
+    "langs/ja/chunks/part_09.json",
+    "langs/ja/chunks/part_10.json",
+    "langs/ja/chunks/part_11.json"
+  ],
+  "masters": [
+    "master_en/master_content.json"
+  ],
+  "ui_files": [
+    "langs/ja/ui.json"
+  ]
+}

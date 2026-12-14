@@ -1,0 +1,11 @@
+{
+  "author": "Дмитрий Волков",
+  "description": "Полный перевод игры Anna Netorase на русский язык (Windows и Android).",
+  "entry": "mod.js",
+  "gameVersion": ">=1.4.0",
+  "id": "tl.ru",
+  "model": 1,
+  "name": "Русский перевод",
+  "priority": 500,
+  "version": "1.1.0"
+}

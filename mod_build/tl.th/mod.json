@@ -1,0 +1,11 @@
+{
+  "author": "Дмитрий Волков",
+  "description": "ม็อดแปลภาษาไทยฉบับสมบูรณ์สำหรับเกม Anna Netorase (Windows และ Android)",
+  "entry": "mod.js",
+  "gameVersion": ">=1.4.0",
+  "id": "tl.th",
+  "model": 1,
+  "name": "แปลภาษาไทย",
+  "priority": 500,
+  "version": "1.1.0"
+}

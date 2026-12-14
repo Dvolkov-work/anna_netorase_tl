@@ -1,0 +1,11 @@
+{
+  "author": "Дмитрий Волков",
+  "description": "Terjemahan Bahasa Indonesia lengkap untuk Anna Netorase (Windows & Android).",
+  "entry": "mod.js",
+  "gameVersion": ">=1.4.0",
+  "id": "tl.id",
+  "model": 1,
+  "name": "Terjemahan Bahasa Indonesia",
+  "priority": 500,
+  "version": "1.1.0"
+}

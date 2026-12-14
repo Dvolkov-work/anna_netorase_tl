@@ -1,0 +1,33 @@
+{
+  "lang": "th",
+  "mod_id": "tl.th",
+  "name": "แปลภาษาไทย",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.0",
+  "author": "Дмитрий Волков",
+  "description": "ม็อดแปลภาษาไทยฉบับสมบูรณ์สำหรับเกม Anna Netorase (Windows และ Android)",
+  "priority": 500,
+  "out_content": "tl/th_content_full.json",
+  "registry_ids": "master_en/registry_ids.json",
+  "chunks": [
+    "langs/th/chunks/part_00.json",
+    "langs/th/chunks/part_01.json",
+    "langs/th/chunks/part_02.json",
+    "langs/th/chunks/part_03.json",
+    "langs/th/chunks/part_04.json",
+    "langs/th/chunks/part_05.json",
+    "langs/th/chunks/part_06.json",
+    "langs/th/chunks/part_07.json",
+    "langs/th/chunks/part_08.json",
+    "langs/th/chunks/part_09.json",
+    "langs/th/chunks/part_10.json",
+    "langs/th/chunks/part_11.json"
+  ],
+  "masters": [
+    "master_en/master_content.json"
+  ],
+  "ui_files": [
+    "langs/th/ui.json"
+  ]
+}
